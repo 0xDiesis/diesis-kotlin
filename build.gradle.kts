@@ -20,7 +20,13 @@ java {
 }
 
 dependencies {
-    api("org.web3j:core:6.0.0")
+    api("org.web3j:core:6.1.0")
+    constraints {
+        // Web3j still pulls the legacy Jackson parser alongside Jackson 3.
+        api("com.fasterxml.jackson.core:jackson-core:2.21.7") {
+            because("Fix parser resource-exhaustion advisories in the 2.21 line")
+        }
+    }
 
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")

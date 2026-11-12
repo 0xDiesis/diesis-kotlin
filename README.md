@@ -70,7 +70,7 @@ dependencies {
 }
 ```
 
-The artifact is `xyz.diesis:diesis:0.1.0`. It exposes `org.web3j:core` 6.0.0 as
+The artifact is `xyz.diesis:diesis:0.1.0`. It exposes `org.web3j:core` 6.1.0 as
 an API dependency, so you don't need to declare web3j yourself.
 
 ## Connect
