@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.4.21"
     `java-library`
     `maven-publish`
 }
@@ -23,7 +23,7 @@ dependencies {
     api("org.web3j:core:6.1.0")
     constraints {
         // Web3j still pulls the legacy Jackson parser alongside Jackson 3.
-        api("com.fasterxml.jackson.core:jackson-core:2.21.7") {
+        api("com.fasterxml.jackson.core:jackson-core:2.21.8") {
             because("Fix parser resource-exhaustion advisories in the 2.21 line")
         }
     }
