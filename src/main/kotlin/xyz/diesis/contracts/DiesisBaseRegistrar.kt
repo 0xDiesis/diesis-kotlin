@@ -17,7 +17,7 @@ object DiesisBaseRegistrar {
     /** JSON ABI of the `DiesisBaseRegistrar` contract. */
     @JvmField
     val JSON: String = arrayOf(
-        "[{\"inputs\":[{\"internalType\":\"contract IDiesisNameRegistry\",\"name\":\"registry_\",\"type\":\"address\"},{\"internalType\":\"address payable\",\"name\":\"treasury_\",\"type\":\"address\"},{\"internalType\":\"address payable\",\"name\":\"maintenance_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"DEFAULT_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"DS_NODE\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"FOUR_CHAR_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"GRACE_PERIOD\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MAX_COMMITMENT_AGE\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MAX_REGISTRATION_DURATION\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MIN_COMMITMENT_AGE\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MIN_REGISTRATION_DURATION\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"PREMIUM_PERIOD\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"START_PREMIUM\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"THREE_CHAR_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"available\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"burnShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"burnSink\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commitments\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"timestamp\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"currentPremium\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"defaultYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"fourCharYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"gracePeriod\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maintenance\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maintenanceShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"bytes32\",\"name\":\"recordsHash\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"},{\"internalType\":\"bytes32\",\"name\":\"secret\",\"type\":\"bytes32\"},{\"internalType\":\"bool\",\"name\":\"reverseRecord\",\"type\":\"bool\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"}],\"name\":\"makeCommitment\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maxCommitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maxRegistrationDuration\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"minCommitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"minRegistrationDuration\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"name\":\"nameExpires\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"normalizeLabel\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"normalized\",\"type\":\"string\"}],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"premiumPeriod\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"},{\"internalType\":\"bytes32\",\"name\":\"secret\",\"type\":\"bytes32\"},{\"internalType\":\"bool\",\"name\":\"reverseRecord\",\"type\":\"bool\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"bytes[]\",\"name\":\"resolverCalls\",\"type\":\"bytes[]\"}],\"name\":\"register\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"registry\",\"outputs\":[{\"internalType\":\"contract IDiesisNameRegistry\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"}],\"name\":\"renew\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"renounceOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"}],\"name\":\"rentPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"name\":\"reservedLabels\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"reverseRegistrar\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"burnShare_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"treasuryShare_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maintenanceShare_\",\"type\":\"uint256\"}],\"name\":\"setFeeSplit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"threeCharYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"fourCharYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"defaultYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"startPremium_\",\"type\":\"uint256\"}],\"name\":\"setPricing\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"name\":\"setReservedLabel\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"reverseRegistrar_\",\"type\":\"address\"}],\"name\":\"setReverseRegistrar\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"minCommitmentAge_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maxCommitmentAge_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"minRegistrationDuration_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maxRegistrationDuration_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"gracePeriod_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"premiumPeriod_\",\"type\":\"uint256\"}],\"name\":\"setTiming\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"startPremium\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"threeCharYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"transferOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"treasury\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"treasuryShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"usedCommitments\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"used\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"burnShare\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"treasuryShare\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maintenanceShare\",\"type\":\"uint256\"}],\"name\":\"FeeSplitUpdated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"timestamp\",\"type\":\"uint64\"}],\"name\":\"NameCommitted\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"name\":\"NameRegistered\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"price\",\"type\":\"uint256\"}],\"name\":\"NameRenewed\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"name\":\"NameReserved\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"previousOwner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"OwnershipTransferred\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"threeCharYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"fourCharYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"defaultYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"startPremium\",\"type\":\"uint256\"}],\"name\":\"PricingUpdated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"burnAmount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"treasuryAmount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maintenanceAmount\",\"type\":\"uint256\"}],\"name\":\"RentPaid\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"reverseRegistrar\",\"type\":\"address\"}],\"name\":\"ReverseRegistrarChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"minCommitmentAge\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maxCommitmentAge\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"minRegistrationDuration\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maxRegistrationDuration\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"gracePeriod\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"premiumPeriod\",\"type\":\"uint256\"}],\"name\":\"TimingUpdated\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"CommitmentMissing\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentTooNew\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentTooOld\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentUsed\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"DurationOutOfRange\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InsufficientPayment\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidLabel\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"NameUnavailable\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"}],\"name\":\"OwnableInvalidOwner\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"OwnableUnauthorizedAccount\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"RecordsHashMismatch\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ReservedLabel\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ResolverCallFailed\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ReverseRecordUnauthorized\",\"type\":\"error\"}]",
+        "[{\"inputs\":[{\"internalType\":\"contract IDiesisNameRegistry\",\"name\":\"registry_\",\"type\":\"address\"},{\"internalType\":\"address payable\",\"name\":\"treasury_\",\"type\":\"address\"},{\"internalType\":\"address payable\",\"name\":\"maintenance_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"DEFAULT_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"DS_NODE\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"FOUR_CHAR_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"GRACE_PERIOD\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MAX_COMMITMENT_AGE\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MAX_REGISTRATION_DURATION\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MIN_COMMITMENT_AGE\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"MIN_REGISTRATION_DURATION\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"PREMIUM_PERIOD\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"START_PREMIUM\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"THREE_CHAR_YEAR_PRICE\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"available\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"burnShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"burnSink\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"commitments\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"timestamp\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"currentPremium\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"defaultYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"fourCharYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"gracePeriod\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"labelSkeleton\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"\",\"type\":\"string\"}],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"lookalikeHolder\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maintenance\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maintenanceShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"bytes32\",\"name\":\"recordsHash\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"},{\"internalType\":\"bytes32\",\"name\":\"secret\",\"type\":\"bytes32\"},{\"internalType\":\"bool\",\"name\":\"reverseRecord\",\"type\":\"bool\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"}],\"name\":\"makeCommitment\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maxCommitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"maxRegistrationDuration\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"minCommitmentAge\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"minRegistrationDuration\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"name\":\"nameExpires\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"normalizeLabel\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"normalized\",\"type\":\"string\"}],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"premiumPeriod\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"},{\"internalType\":\"bytes32\",\"name\":\"secret\",\"type\":\"bytes32\"},{\"internalType\":\"bool\",\"name\":\"reverseRecord\",\"type\":\"bool\"},{\"internalType\":\"uint256\",\"name\":\"nonce\",\"type\":\"uint256\"},{\"internalType\":\"bytes[]\",\"name\":\"resolverCalls\",\"type\":\"bytes[]\"}],\"name\":\"register\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"skeletonHash\",\"type\":\"bytes32\"}],\"name\":\"registeredSkeletonHolders\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"registry\",\"outputs\":[{\"internalType\":\"contract IDiesisNameRegistry\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"}],\"name\":\"renew\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"renounceOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"uint64\",\"name\":\"duration\",\"type\":\"uint64\"}],\"name\":\"rentPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"name\":\"reservedLabels\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"skeletonHash\",\"type\":\"bytes32\"}],\"name\":\"reservedSkeletonHolders\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"reverseRegistrar\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"burnShare_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"treasuryShare_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maintenanceShare_\",\"type\":\"uint256\"}],\"name\":\"setFeeSplit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"threeCharYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"fourCharYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"defaultYearPrice_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"startPremium_\",\"type\":\"uint256\"}],\"name\":\"setPricing\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"name\":\"setReservedLabel\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"reverseRegistrar_\",\"type\":\"address\"}],\"name\":\"setReverseRegistrar\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"minCommitmentAge_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maxCommitmentAge_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"minRegistrationDuration_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"maxRegistrationDuration_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"gracePeriod_\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"premiumPeriod_\",\"type\":\"uint256\"}],\"name\":\"setTiming\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"startPremium\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"threeCharYearPrice\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"transferOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"treasury\",\"outputs\":[{\"internalType\":\"address payable\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"treasuryShare\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"}],\"name\":\"usedCommitments\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"used\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"burnShare\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"treasuryShare\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maintenanceShare\",\"type\":\"uint256\"}],\"name\":\"FeeSplitUpdated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"commitment\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"timestamp\",\"type\":\"uint64\"}],\"name\":\"NameCommitted\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"name\":\"NameRegistered\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"price\",\"type\":\"uint256\"}],\"name\":\"NameRenewed\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"reserved\",\"type\":\"bool\"}],\"name\":\"NameReserved\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"previousOwner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"OwnershipTransferred\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"threeCharYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"fourCharYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"defaultYearPrice\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"startPremium\",\"type\":\"uint256\"}],\"name\":\"PricingUpdated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"labelhash\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"burnAmount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"treasuryAmount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maintenanceAmount\",\"type\":\"uint256\"}],\"name\":\"RentPaid\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"reverseRegistrar\",\"type\":\"address\"}],\"name\":\"ReverseRegistrarChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"minCommitmentAge\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maxCommitmentAge\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"minRegistrationDuration\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"maxRegistrationDuration\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"gracePeriod\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"premiumPeriod\",\"type\":\"uint256\"}],\"name\":\"TimingUpdated\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"CommitmentMissing\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentTooNew\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentTooOld\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"CommitmentUsed\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"DurationOutOfRange\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InsufficientPayment\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidLabel\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"heldBy\",\"type\":\"bytes32\"}],\"name\":\"LookalikeName\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"NameUnavailable\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"}],\"name\":\"OwnableInvalidOwner\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"OwnableUnauthorizedAccount\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"RecordsHashMismatch\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ReservedLabel\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ResolverCallFailed\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ReverseRecordUnauthorized\",\"type\":\"error\"}]",
     ).joinToString("")
 
     /** Canonical signature of `DEFAULT_YEAR_PRICE()`. */
@@ -146,6 +146,18 @@ object DiesisBaseRegistrar {
     /** Selector of `gracePeriod()`. */
     const val GRACE_PERIOD2_SELECTOR: String = "0xa06db7dc"
 
+    /** Canonical signature of `labelSkeleton(string)`. */
+    const val LABEL_SKELETON_SIGNATURE: String = "labelSkeleton(string)"
+
+    /** Selector of `labelSkeleton(string)`. */
+    const val LABEL_SKELETON_SELECTOR: String = "0xf0c94264"
+
+    /** Canonical signature of `lookalikeHolder(string)`. */
+    const val LOOKALIKE_HOLDER_SIGNATURE: String = "lookalikeHolder(string)"
+
+    /** Selector of `lookalikeHolder(string)`. */
+    const val LOOKALIKE_HOLDER_SELECTOR: String = "0xee02c34f"
+
     /** Canonical signature of `maintenance()`. */
     const val MAINTENANCE_SIGNATURE: String = "maintenance()"
 
@@ -218,6 +230,12 @@ object DiesisBaseRegistrar {
     /** Selector of `register(string,address,address,uint64,bytes32,bool,uint256,bytes[])`. */
     const val REGISTER_SELECTOR: String = "0x7e58cb6f"
 
+    /** Canonical signature of `registeredSkeletonHolders(bytes32)`. */
+    const val REGISTERED_SKELETON_HOLDERS_SIGNATURE: String = "registeredSkeletonHolders(bytes32)"
+
+    /** Selector of `registeredSkeletonHolders(bytes32)`. */
+    const val REGISTERED_SKELETON_HOLDERS_SELECTOR: String = "0xda6996b2"
+
     /** Canonical signature of `registry()`. */
     const val REGISTRY_SIGNATURE: String = "registry()"
 
@@ -247,6 +265,12 @@ object DiesisBaseRegistrar {
 
     /** Selector of `reservedLabels(bytes32)`. */
     const val RESERVED_LABELS_SELECTOR: String = "0x68e8115b"
+
+    /** Canonical signature of `reservedSkeletonHolders(bytes32)`. */
+    const val RESERVED_SKELETON_HOLDERS_SIGNATURE: String = "reservedSkeletonHolders(bytes32)"
+
+    /** Selector of `reservedSkeletonHolders(bytes32)`. */
+    const val RESERVED_SKELETON_HOLDERS_SELECTOR: String = "0x92d0699c"
 
     /** Canonical signature of `reverseRegistrar()`. */
     const val REVERSE_REGISTRAR_SIGNATURE: String = "reverseRegistrar()"
@@ -422,6 +446,12 @@ object DiesisBaseRegistrar {
     /** Selector of the `InvalidLabel()` error. */
     const val INVALID_LABEL_ERROR_SELECTOR: String = "0x3d36cb8d"
 
+    /** Canonical signature of the `LookalikeName(bytes32)` error. */
+    const val LOOKALIKE_NAME_ERROR_SIGNATURE: String = "LookalikeName(bytes32)"
+
+    /** Selector of the `LookalikeName(bytes32)` error. */
+    const val LOOKALIKE_NAME_ERROR_SELECTOR: String = "0xfb80e213"
+
     /** Canonical signature of the `NameUnavailable()` error. */
     const val NAME_UNAVAILABLE_ERROR_SIGNATURE: String = "NameUnavailable()"
 
@@ -489,6 +519,16 @@ object DiesisBaseRegistrar {
         val label: String,
     )
 
+    /** Arguments of `labelSkeleton(string)`. */
+    data class LabelSkeletonParams(
+        val label: String,
+    )
+
+    /** Arguments of `lookalikeHolder(string)`. */
+    data class LookalikeHolderParams(
+        val label: String,
+    )
+
     /** Arguments of `makeCommitment(string,address,address,bytes32,uint64,bytes32,bool,uint256)`. */
     data class MakeCommitmentParams(
         val label: String,
@@ -523,6 +563,15 @@ object DiesisBaseRegistrar {
         val resolverCalls: List<DynamicBytes>,
     )
 
+    /**
+     * Arguments of `registeredSkeletonHolders(bytes32)`.
+     *
+     * Most recently registered label for each lookalike skeleton hash.
+     */
+    data class RegisteredSkeletonHoldersParams(
+        val skeletonHash: Bytes32,
+    )
+
     /** Arguments of `renew(string,uint64)`. */
     data class RenewParams(
         val label: String,
@@ -538,6 +587,15 @@ object DiesisBaseRegistrar {
     /** Arguments of `reservedLabels(bytes32)`. */
     data class ReservedLabelsParams(
         val labelhash: Bytes32,
+    )
+
+    /**
+     * Arguments of `reservedSkeletonHolders(bytes32)`.
+     *
+     * Reserved label currently claiming each lookalike skeleton hash.
+     */
+    data class ReservedSkeletonHoldersParams(
+        val skeletonHash: Bytes32,
     )
 
     /** Arguments of `setFeeSplit(uint256,uint256,uint256)`. */
@@ -688,6 +746,11 @@ object DiesisBaseRegistrar {
     /** Arguments of the `InvalidLabel()` error. */
     data object InvalidLabelError
 
+    /** Arguments of the `LookalikeName(bytes32)` error. */
+    data class LookalikeNameError(
+        val heldBy: Bytes32,
+    )
+
     /** Arguments of the `NameUnavailable()` error. */
     data object NameUnavailableError
 
@@ -766,7 +829,7 @@ object DiesisBaseRegistrar {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -1217,6 +1280,44 @@ object DiesisBaseRegistrar {
     fun callGracePeriod(client: Client): BigInteger =
         decodeGracePeriodResult(client.call(encodeGracePeriod()))
 
+    /** ABI function for `labelSkeleton(string)`. */
+    fun functionLabelSkeleton(label: String): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("labelSkeleton", listOf(Utf8String(label)), listOf(object : org.web3j.abi.TypeReference<Utf8String>() {}))
+
+    /** Encodes calldata for `labelSkeleton(string)` without an RPC call. */
+    fun encodeLabelSkeleton(label: String): String = org.web3j.abi.FunctionEncoder.encode(functionLabelSkeleton(label))
+
+    /** Decodes the ABI output of `labelSkeleton(string)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeLabelSkeletonResult(data: String): String {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for labelSkeleton(string)" }
+        return values[0] as String
+    }
+
+    /** Executes a read call for `labelSkeleton(string)`. */
+    fun callLabelSkeleton(client: Client, label: String): String =
+        decodeLabelSkeletonResult(client.call(encodeLabelSkeleton(label)))
+
+    /** ABI function for `lookalikeHolder(string)`. */
+    fun functionLookalikeHolder(label: String): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("lookalikeHolder", listOf(Utf8String(label)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `lookalikeHolder(string)` without an RPC call. */
+    fun encodeLookalikeHolder(label: String): String = org.web3j.abi.FunctionEncoder.encode(functionLookalikeHolder(label))
+
+    /** Decodes the ABI output of `lookalikeHolder(string)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeLookalikeHolderResult(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for lookalikeHolder(string)" }
+        return values[0] as Bytes32
+    }
+
+    /** Executes a read call for `lookalikeHolder(string)`. */
+    fun callLookalikeHolder(client: Client, label: String): Bytes32 =
+        decodeLookalikeHolderResult(client.call(encodeLookalikeHolder(label)))
+
     /** ABI function for `maintenance()`. */
     fun functionMaintenance(): org.web3j.abi.datatypes.Function =
         org.web3j.abi.datatypes.Function("maintenance", emptyList(), listOf(object : org.web3j.abi.TypeReference<Address>() {}))
@@ -1446,6 +1547,25 @@ object DiesisBaseRegistrar {
         return client.send(encodeRegister(label, owner_, resolver_, duration, secret, reverseRecord, nonce, resolverCalls), options)
     }
 
+    /** ABI function for `registeredSkeletonHolders(bytes32)`. */
+    fun functionRegisteredSkeletonHolders(skeletonHash: Bytes32): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("registeredSkeletonHolders", listOf(skeletonHash), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `registeredSkeletonHolders(bytes32)` without an RPC call. */
+    fun encodeRegisteredSkeletonHolders(skeletonHash: Bytes32): String = org.web3j.abi.FunctionEncoder.encode(functionRegisteredSkeletonHolders(skeletonHash))
+
+    /** Decodes the ABI output of `registeredSkeletonHolders(bytes32)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeRegisteredSkeletonHoldersResult(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for registeredSkeletonHolders(bytes32)" }
+        return values[0] as Bytes32
+    }
+
+    /** Executes a read call for `registeredSkeletonHolders(bytes32)`. */
+    fun callRegisteredSkeletonHolders(client: Client, skeletonHash: Bytes32): Bytes32 =
+        decodeRegisteredSkeletonHoldersResult(client.call(encodeRegisteredSkeletonHolders(skeletonHash)))
+
     /** ABI function for `registry()`. */
     fun functionRegistry(): org.web3j.abi.datatypes.Function =
         org.web3j.abi.datatypes.Function("registry", emptyList(), listOf(object : org.web3j.abi.TypeReference<Address>() {}))
@@ -1542,6 +1662,25 @@ object DiesisBaseRegistrar {
     /** Executes a read call for `reservedLabels(bytes32)`. */
     fun callReservedLabels(client: Client, labelhash: Bytes32): Boolean =
         decodeReservedLabelsResult(client.call(encodeReservedLabels(labelhash)))
+
+    /** ABI function for `reservedSkeletonHolders(bytes32)`. */
+    fun functionReservedSkeletonHolders(skeletonHash: Bytes32): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("reservedSkeletonHolders", listOf(skeletonHash), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `reservedSkeletonHolders(bytes32)` without an RPC call. */
+    fun encodeReservedSkeletonHolders(skeletonHash: Bytes32): String = org.web3j.abi.FunctionEncoder.encode(functionReservedSkeletonHolders(skeletonHash))
+
+    /** Decodes the ABI output of `reservedSkeletonHolders(bytes32)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeReservedSkeletonHoldersResult(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for reservedSkeletonHolders(bytes32)" }
+        return values[0] as Bytes32
+    }
+
+    /** Executes a read call for `reservedSkeletonHolders(bytes32)`. */
+    fun callReservedSkeletonHolders(client: Client, skeletonHash: Bytes32): Bytes32 =
+        decodeReservedSkeletonHoldersResult(client.call(encodeReservedSkeletonHolders(skeletonHash)))
 
     /** ABI function for `reverseRegistrar()`. */
     fun functionReverseRegistrar(): org.web3j.abi.datatypes.Function =
@@ -1783,7 +1922,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x7a91e3265b1469f01a44971ff760e073f1d8a3c0d9459bb619329319114c7a3e", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 0) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 3) { "incorrect event data arity" }
         return FeeSplitUpdatedEvent(values[0] as BigInteger, values[1] as BigInteger, values[2] as BigInteger)
     }
@@ -1801,7 +1941,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0xc5b457ccadf2629d35e4a0a4d4d21db34ebb9e7573724cfc720baadd2e7989fd", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return NameCommittedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger)
     }
@@ -1820,7 +1961,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x12bca5f1cac6141c79fe3fb627c756cc4377ccfde4ce32fca482fbfed1aefafb", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 3) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return NameRegisteredEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as String, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[2], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[1] as BigInteger)
     }
@@ -1841,7 +1983,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0xf830146d79dc1c604763faff601cb4b4efdd94e12a078752ede287c0b682d946", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 3) { "incorrect event data arity" }
         return NameRenewedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as String, values[1] as BigInteger, values[2] as BigInteger)
     }
@@ -1860,7 +2003,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0xbc2020847c01f45ee6ba7e74f3648aee4f6cf28e1cab1d7a087729310608fe84", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return NameReservedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as String, values[1] as Boolean)
     }
@@ -1879,7 +2023,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return OwnershipTransferredEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -1899,7 +2044,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x10391582be13a09a314521d7735c10a4c30864aa5ae7191a62b6d443d723fd38", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 0) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 4) { "incorrect event data arity" }
         return PricingUpdatedEvent(values[0] as BigInteger, values[1] as BigInteger, values[2] as BigInteger, values[3] as BigInteger)
     }
@@ -1917,7 +2063,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x0106d0336973cee7928f2a8567dbe56de1f4f835a5158f4b57718d5d2f4f898d", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 4) { "incorrect event data arity" }
         return RentPaidEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger, values[1] as BigInteger, values[2] as BigInteger, values[3] as BigInteger)
     }
@@ -1936,7 +2083,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0x34a80311cdc56a47d7f1767a6501ac19d9b5fcddd4197476b135e4b887c8c450", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return ReverseRegistrarChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -1955,7 +2103,8 @@ object DiesisBaseRegistrar {
         if (log.topics.firstOrNull()?.equals("0xa1b7706ab9ae58170db32d5df6efe5371f2d693d4f06510067fdfe8c7ec7c9db", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 0) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 6) { "incorrect event data arity" }
         return TimingUpdatedEvent(values[0] as BigInteger, values[1] as BigInteger, values[2] as BigInteger, values[3] as BigInteger, values[4] as BigInteger, values[5] as BigInteger)
     }
@@ -2028,6 +2177,15 @@ object DiesisBaseRegistrar {
         val values = decodeLayout("0x" + data.substring(10), AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect custom error arity" }
         return InvalidLabelError
+    }
+
+    /** Decodes the `LookalikeName(bytes32)` custom error, or returns null for another selector. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeLookalikeNameError(data: String): LookalikeNameError? {
+        if (!data.startsWith("0xfb80e213", ignoreCase = true)) return null
+        val values = decodeLayout("0x" + data.substring(10), AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect custom error arity" }
+        return LookalikeNameError(values[0] as Bytes32)
     }
 
     /** Decodes the `NameUnavailable()` custom error, or returns null for another selector. */

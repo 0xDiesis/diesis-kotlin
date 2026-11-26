@@ -223,7 +223,7 @@ object IDiesisErc20Factory {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -391,7 +391,8 @@ object IDiesisErc20Factory {
         if (log.topics.firstOrNull()?.equals("0x569adb7d415a75ff84fdcb6c28d65a72b7d52a353442a79c9d9112d0cfe2ee18", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 3) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return Erc20DeployedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[2], object : org.web3j.abi.TypeReference<Bytes11>(true) {}) as Bytes11), values[0] as BigInteger)
     }
@@ -412,7 +413,8 @@ object IDiesisErc20Factory {
         if (log.topics.firstOrNull()?.equals("0xfeb3db782a3cba9c90bf88ee9124c14b7a59057b4ecfc9bef3f8c12eebc8fed3", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 0) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return TemplateUpdatedEvent(values[0] as Bytes32, values[1] as BigInteger)
     }

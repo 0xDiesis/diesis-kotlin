@@ -339,7 +339,7 @@ object DiesisPrivacyPools {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -654,7 +654,8 @@ object DiesisPrivacyPools {
         if (log.topics.firstOrNull()?.equals("0xa22661d25b454e455e07c403ed1901fc7e9778b0afc48ece693e014fc73ecec5", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return AssociationSetUpdatedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as Bytes32)
     }
@@ -673,7 +674,8 @@ object DiesisPrivacyPools {
         if (log.topics.firstOrNull()?.equals("0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return OwnershipTransferStartedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -693,7 +695,8 @@ object DiesisPrivacyPools {
         if (log.topics.firstOrNull()?.equals("0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return OwnershipTransferredEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -713,7 +716,8 @@ object DiesisPrivacyPools {
         if (log.topics.firstOrNull()?.equals("0xa00c17d90dc9545180b0d6f2e70cc74863ee2e01212b81d549aa3cb67150c936", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return ProviderRegisteredEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as String)
     }

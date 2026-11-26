@@ -190,7 +190,7 @@ object IDiesisIssuanceAuction {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -349,7 +349,8 @@ object IDiesisIssuanceAuction {
         if (log.topics.firstOrNull()?.equals("0x0ba5cb6e9a798e8da4bf4439756becccd1c415856a59263f52b95e4df7896aeb", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return BidAcceptedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as Bytes32, values[1] as BigInteger)
     }
@@ -369,7 +370,8 @@ object IDiesisIssuanceAuction {
         if (log.topics.firstOrNull()?.equals("0x3eaff5c4bc1c3afed59124f37044cb82f3da5b0f17349e8c6767973c14b8dc6f", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return SlotSettledEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as Bytes32, values[1] as BigInteger)
     }

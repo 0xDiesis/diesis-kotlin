@@ -233,10 +233,10 @@ val spotBook: String = DiesisAddresses.DIESIS_SPOT_BOOK
 **In short.** One script rebuilds every generated file from the contracts and
 from `canonical.json`. A check mode tells you if anything is stale.
 
-**Details.** `scripts/generate.py` needs only Python 3. It reads the compiled
-contracts from `../../diesis-core/diesis/contracts/out` and runs that checkout's abi-typegen,
-version 0.9.1 or newer. Set `DIESIS_CONTRACTS_DIR` or `ABI_TYPEGEN` to use a
-different checkout or binary. It generates the bindings in the
+**Details.** `scripts/generate.py` uses Python 3, abi-typegen 0.9.3, and a clean
+contracts checkout built at the revision in
+[`contracts-provenance.json`](contracts-provenance.json). It checks the
+generator executable, compiler version, and normalized ABI hashes. It generates the bindings in the
 `xyz.diesis.contracts` package, and writes `DiesisAddresses.kt`,
 `DiesisChains.kt`, and `DiesisContracts.kt` from `canonical.json`. It copies
 `canonical.json` from `../diesis-js` when that checkout is present.
@@ -273,5 +273,10 @@ MIT
 For a build stored outside the source checkout, set `DIESIS_ARTIFACTS_DIR`
 to the compiled artifact directory. The generator uses it instead of `out/`.
 
-Numbered overload aliases retain selector order across compiler versions. Generation
-uses temporary copies ordered by compiler method identifiers; original artifacts stay intact.
+The contracts checkout defaults to `../../diesis-core/diesis/contracts`. Set
+`DIESIS_CONTRACTS_DIR` to use another checkout at the pinned revision. The
+script finds the release executable in the contracts checkout's installed
+`@0xdoublesharp/abi-typegen` package. Set `ABI_TYPEGEN` to use a copy of that
+release executable from another location.
+
+Numbered overload aliases follow the compiler method selectors.

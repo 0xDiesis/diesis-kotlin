@@ -409,7 +409,7 @@ object IDiesisCoreVault {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -766,7 +766,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0x28e768db988d672e663e2b8b912bdb41f84665306f64258da011c8a42125eb83", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return DepositedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as BigInteger, values[1] as BigInteger)
     }
@@ -786,7 +787,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0x6b4fa85ca65e8c9a560e786b35e22711e597c39cb38de37fc7ce9e80b3fd9797", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return ExitCancelledEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as BigInteger)
     }
@@ -806,7 +808,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0x0fdd20382d87ba494615b97f557ef5aa6b22e4d1688da9455ef22c890b0a2acd", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return ExitProcessedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as BigInteger, values[1] as BigInteger)
     }
@@ -826,7 +829,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0x8a69bbc46fd2289ba4bd4191ddbe10d978f4cf4aa243c16ae54c8f527e085054", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint128::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return ExitRequestedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as BigInteger, values[1] as BigInteger)
     }
@@ -846,7 +850,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0xf4edb87bf1660ca0d28ae080cfe18f09936aa9d95257e50c279686e2e240f968", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return RiskParamChangeExecutedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value)
     }
@@ -865,7 +870,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0x78a93dc26e367d0e2e02faec17201f1d75d2593bf45cc10ee2243ecc0a6a0675", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return RiskParamChangeProposedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, values[0] as BigInteger)
     }
@@ -884,7 +890,8 @@ object IDiesisCoreVault {
         if (log.topics.firstOrNull()?.equals("0xff1b591a7beb0ba451a938606546dc58d2e770f8c39c0505237508a6e6c29a3c", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return StrategyPausedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Uint8>(true) {}) as Uint8).value, values[0] as BigInteger)
     }

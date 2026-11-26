@@ -5,6 +5,7 @@ package xyz.diesis.contracts
 import java.math.BigInteger
 import org.web3j.abi.datatypes.Address
 import org.web3j.abi.datatypes.Bool
+import org.web3j.abi.datatypes.Utf8String
 import org.web3j.abi.datatypes.generated.Bytes32
 import org.web3j.abi.datatypes.generated.Uint256
 import org.web3j.abi.datatypes.generated.Uint64
@@ -14,7 +15,7 @@ object IDiesisNameRegistry {
     /** JSON ABI of the `IDiesisNameRegistry` contract. */
     @JvmField
     val JSON: String = arrayOf(
-        "[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"}],\"name\":\"controllers\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"expiry\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"}],\"name\":\"isApprovedForAll\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"actor\",\"type\":\"address\"}],\"name\":\"isAuthorized\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"isExpired\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"namePolicy\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"ownershipEpoch\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"resolver\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"},{\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"setApprovalForAll\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"},{\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"setController\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"expiry_\",\"type\":\"uint64\"}],\"name\":\"setExpiry\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"policy\",\"type\":\"address\"}],\"name\":\"setNamePolicy\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"name\":\"setOwner\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"}],\"name\":\"setResolver\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"label\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"name\":\"setSubnodeOwner\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"label\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"ttl_\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"expiry_\",\"type\":\"uint64\"}],\"name\":\"setSubnodeRecord\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"ttl_\",\"type\":\"uint64\"}],\"name\":\"setTTL\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"ttl\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"ApprovalForAll\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"ControllerChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"name\":\"ExpiryChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"policy\",\"type\":\"address\"}],\"name\":\"NamePolicyChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"}],\"name\":\"OwnerChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"resolver\",\"type\":\"address\"}],\"name\":\"ResolverChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"ttl\",\"type\":\"uint64\"}],\"name\":\"TTLChanged\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"NotAuthorized\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ZeroOwner\",\"type\":\"error\"}]",
+        "[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"}],\"name\":\"controllers\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"expiry\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"}],\"name\":\"isApprovedForAll\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"actor\",\"type\":\"address\"}],\"name\":\"isAuthorized\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"isExpired\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"namePolicy\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"ownershipEpoch\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"resolver\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"},{\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"setApprovalForAll\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"},{\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"setController\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"expiry_\",\"type\":\"uint64\"}],\"name\":\"setExpiry\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"policy\",\"type\":\"address\"}],\"name\":\"setNamePolicy\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"name\":\"setOwner\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"}],\"name\":\"setResolver\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"label\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"name\":\"setSubnodeOwner\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"}],\"name\":\"setSubnodeOwnerWithLabel\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"label\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"ttl_\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"expiry_\",\"type\":\"uint64\"}],\"name\":\"setSubnodeRecord\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"},{\"internalType\":\"address\",\"name\":\"owner_\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"resolver_\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"ttl_\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"expiry_\",\"type\":\"uint64\"}],\"name\":\"setSubnodeRecordWithLabel\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"internalType\":\"uint64\",\"name\":\"ttl_\",\"type\":\"uint64\"}],\"name\":\"setTTL\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"}],\"name\":\"ttl\",\"outputs\":[{\"internalType\":\"uint64\",\"name\":\"\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"operator\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"ApprovalForAll\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"controller\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"approved\",\"type\":\"bool\"}],\"name\":\"ControllerChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"expiry\",\"type\":\"uint64\"}],\"name\":\"ExpiryChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"policy\",\"type\":\"address\"}],\"name\":\"NamePolicyChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"}],\"name\":\"OwnerChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"resolver\",\"type\":\"address\"}],\"name\":\"ResolverChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"parent\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"string\",\"name\":\"label\",\"type\":\"string\"}],\"name\":\"SubnameLabel\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"node\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"ttl\",\"type\":\"uint64\"}],\"name\":\"TTLChanged\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"InvalidSubnameLabel\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"NotAuthorized\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ZeroOwner\",\"type\":\"error\"}]",
     ).joinToString("")
 
     /** Canonical signature of `controllers(address)`. */
@@ -113,11 +114,23 @@ object IDiesisNameRegistry {
     /** Selector of `setSubnodeOwner(bytes32,bytes32,address)`. */
     const val SET_SUBNODE_OWNER_SELECTOR: String = "0x06ab5923"
 
+    /** Canonical signature of `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    const val SET_SUBNODE_OWNER_WITH_LABEL_SIGNATURE: String = "setSubnodeOwnerWithLabel(bytes32,string,address)"
+
+    /** Selector of `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    const val SET_SUBNODE_OWNER_WITH_LABEL_SELECTOR: String = "0x838f1876"
+
     /** Canonical signature of `setSubnodeRecord(bytes32,bytes32,address,address,uint64,uint64)`. */
     const val SET_SUBNODE_RECORD_SIGNATURE: String = "setSubnodeRecord(bytes32,bytes32,address,address,uint64,uint64)"
 
     /** Selector of `setSubnodeRecord(bytes32,bytes32,address,address,uint64,uint64)`. */
     const val SET_SUBNODE_RECORD_SELECTOR: String = "0x781d8b10"
+
+    /** Canonical signature of `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    const val SET_SUBNODE_RECORD_WITH_LABEL_SIGNATURE: String = "setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)"
+
+    /** Selector of `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    const val SET_SUBNODE_RECORD_WITH_LABEL_SELECTOR: String = "0x6aa02786"
 
     /** Canonical signature of `setTTL(bytes32,uint64)`. */
     const val SET_TTL_SIGNATURE: String = "setTTL(bytes32,uint64)"
@@ -167,11 +180,23 @@ object IDiesisNameRegistry {
     /** Topic 0 of the `ResolverChanged(bytes32,address)` event. */
     const val RESOLVER_CHANGED_EVENT_TOPIC: String = "0x9536641548723c985801eef80fb38603b837722ccd8b61d42f6247c28afd3359"
 
+    /** Canonical signature of the `SubnameLabel(bytes32,bytes32,string)` event. */
+    const val SUBNAME_LABEL_EVENT_SIGNATURE: String = "SubnameLabel(bytes32,bytes32,string)"
+
+    /** Topic 0 of the `SubnameLabel(bytes32,bytes32,string)` event. */
+    const val SUBNAME_LABEL_EVENT_TOPIC: String = "0x321e7df2e48ee65fd6799fa63bbecb8376424474fc07b49cdfa54728e3376ea5"
+
     /** Canonical signature of the `TTLChanged(bytes32,uint64)` event. */
     const val TTL_CHANGED_EVENT_SIGNATURE: String = "TTLChanged(bytes32,uint64)"
 
     /** Topic 0 of the `TTLChanged(bytes32,uint64)` event. */
     const val TTL_CHANGED_EVENT_TOPIC: String = "0xf61ca601ab5014cbdbae708f392599dd04e8a0c284ee70e27da694026a845fe7"
+
+    /** Canonical signature of the `InvalidSubnameLabel()` error. */
+    const val INVALID_SUBNAME_LABEL_ERROR_SIGNATURE: String = "InvalidSubnameLabel()"
+
+    /** Selector of the `InvalidSubnameLabel()` error. */
+    const val INVALID_SUBNAME_LABEL_ERROR_SELECTOR: String = "0x609e1335"
 
     /** Canonical signature of the `NotAuthorized()` error. */
     const val NOT_AUTHORIZED_ERROR_SIGNATURE: String = "NotAuthorized()"
@@ -269,10 +294,27 @@ object IDiesisNameRegistry {
         val owner_: String,
     )
 
+    /** Arguments of `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    data class SetSubnodeOwnerWithLabelParams(
+        val node: Bytes32,
+        val label: String,
+        val owner_: String,
+    )
+
     /** Arguments of `setSubnodeRecord(bytes32,bytes32,address,address,uint64,uint64)`. */
     data class SetSubnodeRecordParams(
         val node: Bytes32,
         val label: Bytes32,
+        val owner_: String,
+        val resolver_: String,
+        val ttl_: BigInteger,
+        val expiry_: BigInteger,
+    )
+
+    /** Arguments of `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    data class SetSubnodeRecordWithLabelParams(
+        val node: Bytes32,
+        val label: String,
         val owner_: String,
         val resolver_: String,
         val ttl_: BigInteger,
@@ -326,11 +368,21 @@ object IDiesisNameRegistry {
         val resolver: String,
     )
 
+    /** Fields of the `SubnameLabel(bytes32,bytes32,string)` event. */
+    data class SubnameLabelEvent(
+        val parent: Bytes32,
+        val node: Bytes32,
+        val label: String,
+    )
+
     /** Fields of the `TTLChanged(bytes32,uint64)` event. */
     data class TTLChangedEvent(
         val node: Bytes32,
         val ttl: BigInteger,
     )
+
+    /** Arguments of the `InvalidSubnameLabel()` error. */
+    data object InvalidSubnameLabelError
 
     /** Arguments of the `NotAuthorized()` error. */
     data object NotAuthorizedError
@@ -391,7 +443,7 @@ object IDiesisNameRegistry {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -754,6 +806,27 @@ object IDiesisNameRegistry {
         return client.send(encodeSetSubnodeOwner(node, label, owner_), options)
     }
 
+    /** ABI function for `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    fun functionSetSubnodeOwnerWithLabel(node: Bytes32, label: String, owner_: String): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("setSubnodeOwnerWithLabel", listOf(node, Utf8String(label), Address(owner_)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `setSubnodeOwnerWithLabel(bytes32,string,address)` without an RPC call. */
+    fun encodeSetSubnodeOwnerWithLabel(node: Bytes32, label: String, owner_: String): String = org.web3j.abi.FunctionEncoder.encode(functionSetSubnodeOwnerWithLabel(node, label, owner_))
+
+    /** Decodes the ABI output of `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeSetSubnodeOwnerWithLabelResult(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for setSubnodeOwnerWithLabel(bytes32,string,address)" }
+        return values[0] as Bytes32
+    }
+
+    /** Sends a write transaction for `setSubnodeOwnerWithLabel(bytes32,string,address)`. */
+    fun sendSetSubnodeOwnerWithLabel(client: Client, node: Bytes32, label: String, owner_: String, options: TransactionOptions): org.web3j.protocol.core.methods.response.EthSendTransaction {
+        require(options.value == java.math.BigInteger.ZERO) { "nonpayable function cannot receive value" }
+        return client.send(encodeSetSubnodeOwnerWithLabel(node, label, owner_), options)
+    }
+
     /** ABI function for `setSubnodeRecord(bytes32,bytes32,address,address,uint64,uint64)`. */
     fun functionSetSubnodeRecord(node: Bytes32, label: Bytes32, owner_: String, resolver_: String, ttl_: BigInteger, expiry_: BigInteger): org.web3j.abi.datatypes.Function =
         org.web3j.abi.datatypes.Function("setSubnodeRecord", listOf(node, label, Address(owner_), Address(resolver_), Uint64(ttl_), Uint64(expiry_)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
@@ -773,6 +846,27 @@ object IDiesisNameRegistry {
     fun sendSetSubnodeRecord(client: Client, node: Bytes32, label: Bytes32, owner_: String, resolver_: String, ttl_: BigInteger, expiry_: BigInteger, options: TransactionOptions): org.web3j.protocol.core.methods.response.EthSendTransaction {
         require(options.value == java.math.BigInteger.ZERO) { "nonpayable function cannot receive value" }
         return client.send(encodeSetSubnodeRecord(node, label, owner_, resolver_, ttl_, expiry_), options)
+    }
+
+    /** ABI function for `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    fun functionSetSubnodeRecordWithLabel(node: Bytes32, label: String, owner_: String, resolver_: String, ttl_: BigInteger, expiry_: BigInteger): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("setSubnodeRecordWithLabel", listOf(node, Utf8String(label), Address(owner_), Address(resolver_), Uint64(ttl_), Uint64(expiry_)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)` without an RPC call. */
+    fun encodeSetSubnodeRecordWithLabel(node: Bytes32, label: String, owner_: String, resolver_: String, ttl_: BigInteger, expiry_: BigInteger): String = org.web3j.abi.FunctionEncoder.encode(functionSetSubnodeRecordWithLabel(node, label, owner_, resolver_, ttl_, expiry_))
+
+    /** Decodes the ABI output of `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeSetSubnodeRecordWithLabelResult(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)" }
+        return values[0] as Bytes32
+    }
+
+    /** Sends a write transaction for `setSubnodeRecordWithLabel(bytes32,string,address,address,uint64,uint64)`. */
+    fun sendSetSubnodeRecordWithLabel(client: Client, node: Bytes32, label: String, owner_: String, resolver_: String, ttl_: BigInteger, expiry_: BigInteger, options: TransactionOptions): org.web3j.protocol.core.methods.response.EthSendTransaction {
+        require(options.value == java.math.BigInteger.ZERO) { "nonpayable function cannot receive value" }
+        return client.send(encodeSetSubnodeRecordWithLabel(node, label, owner_, resolver_, ttl_, expiry_), options)
     }
 
     /** ABI function for `setTTL(bytes32,uint64)`. */
@@ -820,7 +914,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0x17307eab39ab6107e8899845ad3d59bd9653f200f220920489ca2b5937696c31", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return ApprovalForAllEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as Boolean)
     }
@@ -840,7 +935,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0x4c97694570a07277810af7e5669ffd5f6a2d6b74b6e9a274b8b870fd5114cf87", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bool::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return ControllerChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value, values[0] as Boolean)
     }
@@ -859,7 +955,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0xa4d71ce09e683793b05f974bd978134a6af6a4effc75dc78facea36d37adaa99", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return ExpiryChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger)
     }
@@ -878,7 +975,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0xbb8fbbf4b28f404feae50d6feae46ec18c493e87f4571a89da2d18b8094c2227", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return NamePolicyChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -897,7 +995,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0xd3d10d874a10020c2bce719499d1fd8756d880b128eb2945dd01b3830854e716", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return OwnerChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -917,7 +1016,8 @@ object IDiesisNameRegistry {
         if (log.topics.firstOrNull()?.equals("0x9536641548723c985801eef80fb38603b837722ccd8b61d42f6247c28afd3359", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 2) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf()) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf()) { it }) as List<Any>
         require(values.size == 0) { "incorrect event data arity" }
         return ResolverChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Address>(true) {}) as Address).value)
     }
@@ -931,13 +1031,35 @@ object IDiesisNameRegistry {
         return filter
     }
 
+    /** Decodes a matching `SubnameLabel(bytes32,bytes32,string)` log, or returns null. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeSubnameLabelEvent(log: org.web3j.protocol.core.methods.response.Log): SubnameLabelEvent? {
+        if (log.topics.firstOrNull()?.equals("0x321e7df2e48ee65fd6799fa63bbecb8376424474fc07b49cdfa54728e3376ea5", ignoreCase = true) != true) return null
+        val indexed = log.topics.drop(1)
+        if (indexed.size != 2) return null
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(true) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Utf8String::class.java); decoded.value })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect event data arity" }
+        return SubnameLabelEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), (org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[1], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as String)
+    }
+
+    /** Creates an SDK filter for `SubnameLabel(bytes32,bytes32,string)` at one contract address. */
+    fun filterSubnameLabelEvent(address: String, fromBlock: org.web3j.protocol.core.DefaultBlockParameter, toBlock: org.web3j.protocol.core.DefaultBlockParameter, parent: Bytes32? = null, node: Bytes32? = null): org.web3j.protocol.core.methods.request.EthFilter {
+        val filter = org.web3j.protocol.core.methods.request.EthFilter(fromBlock, toBlock, address)
+        filter.addSingleTopic("0x321e7df2e48ee65fd6799fa63bbecb8376424474fc07b49cdfa54728e3376ea5")
+        if (parent == null) filter.addNullTopic() else filter.addSingleTopic("0x" + org.web3j.abi.TypeEncoder.encode(parent))
+        if (node == null) filter.addNullTopic() else filter.addSingleTopic("0x" + org.web3j.abi.TypeEncoder.encode(node))
+        return filter
+    }
+
     /** Decodes a matching `TTLChanged(bytes32,uint64)` log, or returns null. */
     @Suppress("UNCHECKED_CAST")
     fun decodeTTLChangedEvent(log: org.web3j.protocol.core.methods.response.Log): TTLChangedEvent? {
         if (log.topics.firstOrNull()?.equals("0xf61ca601ab5014cbdbae708f392599dd04e8a0c284ee70e27da694026a845fe7", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 1) { "incorrect event data arity" }
         return TTLChangedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger)
     }
@@ -948,6 +1070,15 @@ object IDiesisNameRegistry {
         filter.addSingleTopic("0xf61ca601ab5014cbdbae708f392599dd04e8a0c284ee70e27da694026a845fe7")
         if (node == null) filter.addNullTopic() else filter.addSingleTopic("0x" + org.web3j.abi.TypeEncoder.encode(node))
         return filter
+    }
+
+    /** Decodes the `InvalidSubnameLabel()` custom error, or returns null for another selector. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeInvalidSubnameLabelError(data: String): InvalidSubnameLabelError? {
+        if (!data.startsWith("0x609e1335", ignoreCase = true)) return null
+        val values = decodeLayout("0x" + data.substring(10), AbiTuple(listOf()) { it }) as List<Any>
+        require(values.size == 0) { "incorrect custom error arity" }
+        return InvalidSubnameLabelError
     }
 
     /** Decodes the `NotAuthorized()` custom error, or returns null for another selector. */

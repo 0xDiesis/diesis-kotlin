@@ -17,7 +17,7 @@ object IDiesisMarkets {
     /** JSON ABI of the `IDiesisMarkets` contract. */
     @JvmField
     val JSON: String = arrayOf(
-        "[{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"internalType\":\"uint256\",\"name\":\"currentPrice\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"referencePrice\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"thresholdBps\",\"type\":\"uint256\"}],\"name\":\"checkCircuitBreaker\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"tripped\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"baseToken\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"quoteToken\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"tickSize\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"lotSize\",\"type\":\"uint64\"},{\"internalType\":\"uint256\",\"name\":\"bond\",\"type\":\"uint256\"}],\"name\":\"createSpotMarket\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes11\",\"name\":\"symbol\",\"type\":\"bytes11\"},{\"internalType\":\"string\",\"name\":\"name\",\"type\":\"string\"},{\"internalType\":\"uint256\",\"name\":\"initialSupply\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"dsBond\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"usdcFee\",\"type\":\"uint256\"}],\"name\":\"deployTokenAndSpotBook\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"name\":\"getMarket\",\"outputs\":[{\"components\":[{\"internalType\":\"bytes32\",\"name\":\"slot0\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"slot1\",\"type\":\"bytes32\"},{\"internalType\":\"uint256\",\"name\":\"maxOpenInterest\",\"type\":\"uint256\"}],\"internalType\":\"struct IDiesisMarkets.PackedMarket\",\"name\":\"market\",\"type\":\"tuple\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"name\":\"resumeMarket\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"success\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"priceDeviation\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"threshold\",\"type\":\"uint256\"}],\"name\":\"CircuitBreakerTriggered\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"baseToken\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"quoteToken\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint8\",\"name\":\"marketType\",\"type\":\"uint8\"}],\"name\":\"MarketCreated\",\"type\":\"event\"}]",
+        "[{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"internalType\":\"uint256\",\"name\":\"currentPrice\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"referencePrice\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"thresholdBps\",\"type\":\"uint256\"}],\"name\":\"checkCircuitBreaker\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"tripped\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"baseToken\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"quoteToken\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"tickSize\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"lotSize\",\"type\":\"uint64\"},{\"internalType\":\"uint256\",\"name\":\"bond\",\"type\":\"uint256\"}],\"name\":\"createSpotMarket\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"baseToken\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"quoteToken\",\"type\":\"address\"},{\"internalType\":\"uint64\",\"name\":\"tickSize\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"lotSize\",\"type\":\"uint64\"},{\"internalType\":\"uint64\",\"name\":\"priceDenominator\",\"type\":\"uint64\"},{\"internalType\":\"uint256\",\"name\":\"bond\",\"type\":\"uint256\"}],\"name\":\"createSpotMarketV1\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes11\",\"name\":\"symbol\",\"type\":\"bytes11\"},{\"internalType\":\"string\",\"name\":\"name\",\"type\":\"string\"},{\"internalType\":\"uint256\",\"name\":\"initialSupply\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"dsBond\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"usdcFee\",\"type\":\"uint256\"}],\"name\":\"deployTokenAndSpotBook\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"name\":\"getMarket\",\"outputs\":[{\"components\":[{\"internalType\":\"bytes32\",\"name\":\"slot0\",\"type\":\"bytes32\"},{\"internalType\":\"bytes32\",\"name\":\"slot1\",\"type\":\"bytes32\"},{\"internalType\":\"uint256\",\"name\":\"maxOpenInterest\",\"type\":\"uint256\"}],\"internalType\":\"struct IDiesisMarkets.PackedMarket\",\"name\":\"market\",\"type\":\"tuple\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"name\":\"getMarketPricing\",\"outputs\":[{\"internalType\":\"uint8\",\"name\":\"pricingVersion\",\"type\":\"uint8\"},{\"internalType\":\"uint64\",\"name\":\"priceDenominator\",\"type\":\"uint64\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"}],\"name\":\"resumeMarket\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"success\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"priceDeviation\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"threshold\",\"type\":\"uint256\"}],\"name\":\"CircuitBreakerTriggered\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"baseToken\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"address\",\"name\":\"quoteToken\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint8\",\"name\":\"marketType\",\"type\":\"uint8\"}],\"name\":\"MarketCreated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"marketId\",\"type\":\"bytes32\"},{\"indexed\":false,\"internalType\":\"uint8\",\"name\":\"pricingVersion\",\"type\":\"uint8\"},{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"priceDenominator\",\"type\":\"uint64\"}],\"name\":\"MarketPricingDefinedV1\",\"type\":\"event\"}]",
     ).joinToString("")
 
     /** Canonical signature of `checkCircuitBreaker(bytes32,uint256,uint256,uint256)`. */
@@ -32,6 +32,12 @@ object IDiesisMarkets {
     /** Selector of `createSpotMarket(address,address,uint64,uint64,uint256)`. */
     const val CREATE_SPOT_MARKET_SELECTOR: String = "0x6fc2e470"
 
+    /** Canonical signature of `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`. */
+    const val CREATE_SPOT_MARKET_V1_SIGNATURE: String = "createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)"
+
+    /** Selector of `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`. */
+    const val CREATE_SPOT_MARKET_V1_SELECTOR: String = "0x33407c52"
+
     /** Canonical signature of `deployTokenAndSpotBook(bytes11,string,uint256,uint256,uint256)`. */
     const val DEPLOY_TOKEN_AND_SPOT_BOOK_SIGNATURE: String = "deployTokenAndSpotBook(bytes11,string,uint256,uint256,uint256)"
 
@@ -43,6 +49,12 @@ object IDiesisMarkets {
 
     /** Selector of `getMarket(bytes32)`. */
     const val GET_MARKET_SELECTOR: String = "0xc3c95c7b"
+
+    /** Canonical signature of `getMarketPricing(bytes32)`. */
+    const val GET_MARKET_PRICING_SIGNATURE: String = "getMarketPricing(bytes32)"
+
+    /** Selector of `getMarketPricing(bytes32)`. */
+    const val GET_MARKET_PRICING_SELECTOR: String = "0x6f710490"
 
     /** Canonical signature of `resumeMarket(bytes32)`. */
     const val RESUME_MARKET_SIGNATURE: String = "resumeMarket(bytes32)"
@@ -61,6 +73,12 @@ object IDiesisMarkets {
 
     /** Topic 0 of the `MarketCreated(bytes32,address,address,uint8)` event. */
     const val MARKET_CREATED_EVENT_TOPIC: String = "0xf0824d22d1e2dcd5de4f4124f6fc116f8b849a77751e04c5d24c89534ab6ce79"
+
+    /** Canonical signature of the `MarketPricingDefinedV1(bytes32,uint8,uint64)` event. */
+    const val MARKET_PRICING_DEFINED_V1_EVENT_SIGNATURE: String = "MarketPricingDefinedV1(bytes32,uint8,uint64)"
+
+    /** Topic 0 of the `MarketPricingDefinedV1(bytes32,uint8,uint64)` event. */
+    const val MARKET_PRICING_DEFINED_V1_EVENT_TOPIC: String = "0x6ccc92d45a08140bf9f7e0c70ee7a9d6fde1a454dc56e70a9ce66031d1b4acaf"
 
     /** The `PackedMarket` tuple. */
     data class PackedMarket(
@@ -98,6 +116,21 @@ object IDiesisMarkets {
     )
 
     /**
+     * Arguments of `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`.
+     *
+     * positive and divides lotSize exactly; identity commits it independently of legacy markets, including when denominator equals one.
+     * Config-owner provisioning of immutable Spot V1 units. Denominator is
+     */
+    data class CreateSpotMarketV1Params(
+        val baseToken: String,
+        val quoteToken: String,
+        val tickSize: BigInteger,
+        val lotSize: BigInteger,
+        val priceDenominator: BigInteger,
+        val bond: BigInteger,
+    )
+
+    /**
      * Arguments of `deployTokenAndSpotBook(bytes11,string,uint256,uint256,uint256)`.
      *
      * Deploys a token through the factory and creates its USDC spot market atomically.
@@ -112,6 +145,16 @@ object IDiesisMarkets {
 
     /** Arguments of `getMarket(bytes32)`. */
     data class GetMarketParams(
+        val marketId: Bytes32,
+    )
+
+    /**
+     * Arguments of `getMarketPricing(bytes32)`.
+     *
+     * Unknown or corrupt definitions revert. Legacy markets return (0,1).
+     * Validates the full immutable pricing definition and market identity.
+     */
+    data class GetMarketPricingParams(
         val marketId: Bytes32,
     )
 
@@ -133,6 +176,13 @@ object IDiesisMarkets {
         val baseToken: String,
         val quoteToken: String,
         val marketType: BigInteger,
+    )
+
+    /** Fields of the `MarketPricingDefinedV1(bytes32,uint8,uint64)` event. */
+    data class MarketPricingDefinedV1Event(
+        val marketId: Bytes32,
+        val pricingVersion: BigInteger,
+        val priceDenominator: BigInteger,
     )
 
     /** Gas and payable value for a write transaction. */
@@ -188,7 +238,7 @@ object IDiesisMarkets {
         private val element: AbiLayout,
         private val fixedSize: Int?,
     ) : AbiLayout {
-        override val dynamic: Boolean = fixedSize == null || element.dynamic
+        override val dynamic: Boolean = fixedSize == null || (fixedSize > 0 && element.dynamic)
         override val headBytes: Int = if (dynamic) 32 else Math.multiplyExact(fixedSize!!, element.headBytes)
         override fun read(hex: String, at: Int): Any {
             val count = fixedSize ?: word(hex, at).intValueExact()
@@ -293,6 +343,27 @@ object IDiesisMarkets {
         return client.send(encodeCreateSpotMarket(baseToken, quoteToken, tickSize, lotSize, bond), options)
     }
 
+    /** ABI function for `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`. */
+    fun functionCreateSpotMarketV1(baseToken: String, quoteToken: String, tickSize: BigInteger, lotSize: BigInteger, priceDenominator: BigInteger, bond: BigInteger): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("createSpotMarketV1", listOf(Address(baseToken), Address(quoteToken), Uint64(tickSize), Uint64(lotSize), Uint64(priceDenominator), Uint256(bond)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}))
+
+    /** Encodes calldata for `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)` without an RPC call. */
+    fun encodeCreateSpotMarketV1(baseToken: String, quoteToken: String, tickSize: BigInteger, lotSize: BigInteger, priceDenominator: BigInteger, bond: BigInteger): String = org.web3j.abi.FunctionEncoder.encode(functionCreateSpotMarketV1(baseToken, quoteToken, tickSize, lotSize, priceDenominator, bond))
+
+    /** Decodes the ABI output of `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeCreateSpotMarketV1Result(data: String): Bytes32 {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Bytes32::class.java); decoded })) { it }) as List<Any>
+        require(values.size == 1) { "incorrect result arity for createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)" }
+        return values[0] as Bytes32
+    }
+
+    /** Sends a write transaction for `createSpotMarketV1(address,address,uint64,uint64,uint64,uint256)`. */
+    fun sendCreateSpotMarketV1(client: Client, baseToken: String, quoteToken: String, tickSize: BigInteger, lotSize: BigInteger, priceDenominator: BigInteger, bond: BigInteger, options: TransactionOptions): org.web3j.protocol.core.methods.response.EthSendTransaction {
+        require(options.value == java.math.BigInteger.ZERO) { "nonpayable function cannot receive value" }
+        return client.send(encodeCreateSpotMarketV1(baseToken, quoteToken, tickSize, lotSize, priceDenominator, bond), options)
+    }
+
     /** ABI function for `deployTokenAndSpotBook(bytes11,string,uint256,uint256,uint256)`. */
     fun functionDeployTokenAndSpotBook(symbol: Bytes11, name: String, initialSupply: BigInteger, dsBond: BigInteger, usdcFee: BigInteger): org.web3j.abi.datatypes.Function =
         org.web3j.abi.datatypes.Function("deployTokenAndSpotBook", listOf(symbol, Utf8String(name), Uint256(initialSupply), Uint256(dsBond), Uint256(usdcFee)), listOf(object : org.web3j.abi.TypeReference<Bytes32>() {}, object : org.web3j.abi.TypeReference<Address>() {}))
@@ -339,6 +410,31 @@ object IDiesisMarkets {
     fun callGetMarket(client: Client, marketId: Bytes32): PackedMarket =
         decodeGetMarketResult(client.call(encodeGetMarket(marketId)))
 
+    /** ABI function for `getMarketPricing(bytes32)`. */
+    fun functionGetMarketPricing(marketId: Bytes32): org.web3j.abi.datatypes.Function =
+        org.web3j.abi.datatypes.Function("getMarketPricing", listOf(marketId), listOf(object : org.web3j.abi.TypeReference<Uint8>() {}, object : org.web3j.abi.TypeReference<Uint64>() {}))
+
+    /** Encodes calldata for `getMarketPricing(bytes32)` without an RPC call. */
+    fun encodeGetMarketPricing(marketId: Bytes32): String = org.web3j.abi.FunctionEncoder.encode(functionGetMarketPricing(marketId))
+
+    /** Decoded result of `getMarketPricing(bytes32)`. */
+    data class GetMarketPricingResult(
+        val pricingVersion: BigInteger,
+        val priceDenominator: BigInteger,
+    )
+
+    /** Decodes the ABI output of `getMarketPricing(bytes32)`. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeGetMarketPricingResult(data: String): GetMarketPricingResult {
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint8::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        require(values.size == 2) { "incorrect result arity for getMarketPricing(bytes32)" }
+        return GetMarketPricingResult(values[0] as BigInteger, values[1] as BigInteger)
+    }
+
+    /** Executes a read call for `getMarketPricing(bytes32)`. */
+    fun callGetMarketPricing(client: Client, marketId: Bytes32): GetMarketPricingResult =
+        decodeGetMarketPricingResult(client.call(encodeGetMarketPricing(marketId)))
+
     /** ABI function for `resumeMarket(bytes32)`. */
     fun functionResumeMarket(marketId: Bytes32): org.web3j.abi.datatypes.Function =
         org.web3j.abi.datatypes.Function("resumeMarket", listOf(marketId), listOf(object : org.web3j.abi.TypeReference<Uint256>() {}))
@@ -366,7 +462,8 @@ object IDiesisMarkets {
         if (log.topics.firstOrNull()?.equals("0x87d09f8d113537ba54657d441869c64eaabd7d0ab7790d880eada2e451379822", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint256::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 2) { "incorrect event data arity" }
         return CircuitBreakerTriggeredEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger, values[1] as BigInteger)
     }
@@ -385,7 +482,8 @@ object IDiesisMarkets {
         if (log.topics.firstOrNull()?.equals("0xf0824d22d1e2dcd5de4f4124f6fc116f8b849a77751e04c5d24c89534ab6ce79", ignoreCase = true) != true) return null
         val indexed = log.topics.drop(1)
         if (indexed.size != 1) return null
-        val values = decodeLayout(log.data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Address::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Address::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint8::class.java); decoded.value })) { it }) as List<Any>
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Address::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Address::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint8::class.java); decoded.value })) { it }) as List<Any>
         require(values.size == 3) { "incorrect event data arity" }
         return MarketCreatedEvent((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as String, values[1] as String, values[2] as BigInteger)
     }
@@ -394,6 +492,26 @@ object IDiesisMarkets {
     fun filterMarketCreatedEvent(address: String, fromBlock: org.web3j.protocol.core.DefaultBlockParameter, toBlock: org.web3j.protocol.core.DefaultBlockParameter, marketId: Bytes32? = null): org.web3j.protocol.core.methods.request.EthFilter {
         val filter = org.web3j.protocol.core.methods.request.EthFilter(fromBlock, toBlock, address)
         filter.addSingleTopic("0xf0824d22d1e2dcd5de4f4124f6fc116f8b849a77751e04c5d24c89534ab6ce79")
+        if (marketId == null) filter.addNullTopic() else filter.addSingleTopic("0x" + org.web3j.abi.TypeEncoder.encode(marketId))
+        return filter
+    }
+
+    /** Decodes a matching `MarketPricingDefinedV1(bytes32,uint8,uint64)` log, or returns null. */
+    @Suppress("UNCHECKED_CAST")
+    fun decodeMarketPricingDefinedV1Event(log: org.web3j.protocol.core.methods.response.Log): MarketPricingDefinedV1Event? {
+        if (log.topics.firstOrNull()?.equals("0x6ccc92d45a08140bf9f7e0c70ee7a9d6fde1a454dc56e70a9ce66031d1b4acaf", ignoreCase = true) != true) return null
+        val indexed = log.topics.drop(1)
+        if (indexed.size != 1) return null
+        val data = if (log.data.isEmpty()) "0x" else log.data
+        val values = decodeLayout(data, AbiTuple(listOf(AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint8::class.java); decoded.value }, AbiAtom(false) { hex, at -> val decoded = org.web3j.abi.TypeDecoder.decode(hex, Math.multiplyExact(at, 2), Uint64::class.java); decoded.value })) { it }) as List<Any>
+        require(values.size == 2) { "incorrect event data arity" }
+        return MarketPricingDefinedV1Event((org.web3j.abi.FunctionReturnDecoder.decodeIndexedValue(indexed[0], object : org.web3j.abi.TypeReference<Bytes32>(true) {}) as Bytes32), values[0] as BigInteger, values[1] as BigInteger)
+    }
+
+    /** Creates an SDK filter for `MarketPricingDefinedV1(bytes32,uint8,uint64)` at one contract address. */
+    fun filterMarketPricingDefinedV1Event(address: String, fromBlock: org.web3j.protocol.core.DefaultBlockParameter, toBlock: org.web3j.protocol.core.DefaultBlockParameter, marketId: Bytes32? = null): org.web3j.protocol.core.methods.request.EthFilter {
+        val filter = org.web3j.protocol.core.methods.request.EthFilter(fromBlock, toBlock, address)
+        filter.addSingleTopic("0x6ccc92d45a08140bf9f7e0c70ee7a9d6fde1a454dc56e70a9ce66031d1b4acaf")
         if (marketId == null) filter.addNullTopic() else filter.addSingleTopic("0x" + org.web3j.abi.TypeEncoder.encode(marketId))
         return filter
     }
